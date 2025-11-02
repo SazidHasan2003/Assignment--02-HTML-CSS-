@@ -1,0 +1,985 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+
+  font-family: "Inter", sans-serif;
+}
+
+/* headwe section starts */
+
+.header-container {
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+.header-container .nav-section {
+  display: none;
+}
+.header-container nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #06c167;
+  margin-top: 2rem;
+}
+.header-container nav .logo,
+.header-container nav .hamburger img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-container nav .logo h1 {
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+.header-container nav .hamburger img {
+  width: 3.5rem;
+}
+
+/* header section ends */
+
+/* Hero section starts */
+main {
+  max-width: 85%;
+  margin: 3.5rem auto 0 auto;
+}
+main .hero-section-text {
+  width: 100%;
+}
+
+main .hero-section-text h1 {
+  text-align: center;
+  font-weight: 500;
+  font-size: 3.8rem;
+}
+
+main .hero-section-text P {
+  padding-top: 2.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  line-height: 1.3rem;
+}
+
+main .hero-section-text button {
+  width: 100%;
+  background-color: #06c167;
+  border: none;
+  color: #ffffff;
+  font-size: 1rem;
+  padding: 2rem 0;
+  margin-top: 2.5rem;
+  font-size: 1rem;
+}
+
+main .hero-section-text button img {
+  margin-left: 1rem;
+}
+
+.hero-section-img {
+  margin-top: 3rem;
+  width: 100%;
+}
+
+.hero-section-img-desktop {
+  display: none;
+}
+
+.hero-section-img img {
+  width: 100%;
+  object-fit: cover;
+  background-position: center;
+}
+
+.hero-logo-desktop {
+  display: none;
+}
+
+.hero-logo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  border-bottom: 1px solid #707070;
+  padding-bottom: 2rem;
+}
+
+.hero-logo img {
+  width: 40%;
+}
+
+.hero-logo img:nth-child(3) {
+  padding-top: 1rem;
+  margin: 0 auto;
+}
+
+/* Hero section ends */
+
+/* Support logo starts */
+
+.supports {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  border-bottom: 1px solid #707070;
+  padding-bottom: 4rem;
+}
+
+.support-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 2rem;
+  padding-top: 4rem;
+}
+
+.support-logo-text h2 {
+  font-weight: 400;
+  color: #1d1d1f;
+  font-size: 1.2rem;
+}
+
+.support-logo-text p {
+  font-size: 1rem;
+  color: #1d1d1f;
+}
+
+/* Support logo ends */
+
+/* Healthy food starts */
+.healthy-food {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.healthy-food-img img:first-of-type {
+  display: block;
+}
+.desktop-img-healthy {
+  display: none;
+}
+
+.healthy-food .healthy-food-img {
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.healthy-food .healthy-food-img img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.healthy-food .healthy-food-text {
+  width: 100%;
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+.healthy-food .healthy-food-text p {
+  text-align: center;
+  padding-bottom: 1.5rem;
+  color: #1d1d1f;
+}
+
+.healthy-food .healthy-food-text .healtht-food-heading h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #1d1d1f;
+  font-weight: 600;
+}
+.healthy-food .healthy-food-text .healthy-food-list {
+  padding-left: 2rem;
+  padding-top: 2rem;
+}
+
+.healthy-food .healthy-food-text .healthy-food-list li {
+  line-height: 3rem;
+  list-style-image: url("../assets/mobile_assets/tick\ icon.png");
+}
+/* Healthy food ends */
+
+/* veggie food starts */
+.veggie-food {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.veggie-food .veggie-food-text {
+  width: 100%;
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.veggie-food .veggie-food-text p {
+  padding-bottom: 1.5rem;
+  color: #1d1d1f;
+}
+
+.veggie-food .veggie-food-text .veggie-food-heading h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #1d1d1f;
+  font-weight: 600;
+}
+
+.veggie-product-information {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3rem;
+}
+
+.veggie-product-information .product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.veggie-product-information .product h3 {
+  font-size: 3rem;
+  color: #06c167;
+}
+
+.veggie-product-information .product p {
+  color: #1d1d1f;
+  line-height: 3rem;
+}
+
+.veggie-food .veggie-food-text button {
+  width: 100%;
+  background-color: #06c167;
+  border: none;
+  color: #ffffff;
+  padding: 2rem 0;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.veggie-food .veggie-food-text button img {
+  margin-left: 1.5rem;
+}
+
+.veggie-food .veggie-food-img {
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.veggie-food .veggie-food-img img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.veggie-food-img img:first-of-type {
+  display: block;
+}
+.veggie-food-img-desktop {
+  display: none;
+}
+
+.food-varity-heading {
+  margin-top: 8rem;
+}
+.food-varity-heading p {
+  text-align: center;
+  color: #1d1d1f;
+  margin-bottom: 0.5rem;
+}
+
+.food-varity-heading h3 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #1d1d1f;
+}
+
+.food-varity-wrapper {
+  /* width: 100%; */
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  margin-top: 3rem;
+}
+
+.food-varity-img {
+  width: 100%;
+}
+
+.food-varity-img img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.food-varity-text {
+  background-color: #f0f1ec;
+  padding-top: 3rem;
+  border: 1px solid #06c167;
+}
+
+.food-varity-text:active {
+  transition: transform 0.2s ease-in-out;
+  transform: scale(1.1); /* Slightly increase the size when tapped */
+}
+
+.food-varity-text h3 {
+  font-size: 2.5rem;
+  padding-left: 2rem;
+  font-weight: 600;
+}
+
+.food-varity-text h3:nth-child(2) {
+  margin-bottom: 2rem;
+}
+
+.food-varity-text p {
+  font-size: 1.5rem;
+
+  padding-left: 2rem;
+}
+
+.food-varity-text button {
+  border: none;
+  background-color: #f0ede2;
+  color: #06c167;
+  font-size: 1rem;
+  margin-top: 3rem;
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  margin-bottom: 3rem;
+}
+
+.food-varity-text button img {
+  margin-left: 1rem;
+}
+
+/* Product card starts */
+
+.product-card-container {
+  margin-top: 6rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-heading p {
+  text-align: center;
+  font-size: 1rem;
+}
+
+.card-heading h3 {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+.product-card-container .card-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+  width: 100%;
+  gap: 3rem;
+}
+
+.product-card-container .card-list .food-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #767675;
+}
+
+.product-card-container .card-list .food-card .card-img,
+.card-text {
+  padding-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.product-card-container .card-list .food-card .card-text button {
+  border: 3px solid #06c167;
+  background: none;
+  color: #06c167;
+  padding: 1rem 3rem;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.product-card-container .card-list .food-card .card-text h3 {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-top: -1rem;
+}
+
+.product-card-container .card-list .food-card .card-text p {
+  color: #06c167;
+  font-size: 1.5rem;
+}
+
+.product-card-container .card-list .food-card .card-text span {
+  color: #767675;
+  font-size: 1.5rem;
+  text-decoration: line-through;
+}
+.product-card-container .card-list .food-card .card-text button img {
+  margin-left: 1rem;
+}
+
+/* Product card ends */
+
+/* Background img starts */
+.backgroun {
+  margin-top: 4rem;
+  text-align: center;
+
+  width: 100%;
+  height: 100vh;
+  background-image: url(../assets/mobile_assets/backgroung\ img.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.backgroun h3 {
+  padding-top: 15rem;
+  font-size: 3rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.backgroun button {
+  margin-top: 2rem;
+  border: none;
+  background-color: #06c167;
+  color: #ffffff;
+  padding: 1rem 5rem;
+  line-height: 2rem;
+  font-size: 1rem;
+}
+
+.backgroun button img {
+  margin-left: 1rem;
+}
+
+/* Background img ends */
+
+/* Footer section starts */
+.footer-container {
+  width: 85%;
+  margin: 3rem auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+}
+
+.footer-container .foodies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+.footer-container .foodies h3 {
+  color: #06c167;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.footer-container .foodies p {
+  color: #1d1d1f;
+  text-align: center;
+  font-size: 1rem;
+  font-size: 1.5rem;
+}
+
+.footer-container .foodies .footer-icon img {
+  margin-left: 1rem;
+}
+
+.about-us h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.about-us ul {
+  list-style: none;
+  margin-top: 2rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.about-us ul li {
+  margin-bottom: 1rem;
+}
+
+.company h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.company ul {
+  list-style: none;
+  margin-top: 2rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.company ul li {
+  margin-bottom: 1rem;
+}
+
+.get-in-touch h3 {
+  text-align: center;
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+.get-in-touch p {
+  margin-top: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.get-in-touch .mail-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.get-in-touch .mail-form form input[type="email"] {
+  height: 3rem;
+  background-color: #f0f1ec;
+  text-align: center;
+  border: none;
+}
+
+.get-in-touch .mail-form form button {
+  margin-top: 0.5rem;
+  border: none;
+  color: #ffffff;
+  background-color: #06c167;
+  padding: 1rem 0;
+  font-size: 1rem;
+}
+
+.footer-container p {
+  text-align: center;
+  color: #1d1d1f;
+  margin-bottom: 1rem;
+}
+body .copyright {
+  display: none;
+}
+
+/* Footer section ends */
+
+/* media query */
+@media (min-width: 1440px) {
+  .header-container .hamburger {
+    display: none;
+  }
+  .header-container .nav-section {
+    display: block;
+    color: #1d1d1f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .header-container .nav-section ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.2rem;
+    font-size: 1rem;
+  }
+
+  .header-container .nav-section ul li a {
+    text-decoration: none;
+    color: #1d1d1f;
+  }
+
+  .header-container .nav-section ul li a:hover {
+    color: #06c167;
+  }
+
+  /* Hero section starts */
+  .hero-section {
+    display: flex;
+    align-items: normal;
+    gap: 3rem;
+  }
+
+  main .hero-section-text {
+    width: 100%;
+    padding-top: 4rem;
+  }
+
+  main .hero-section-text h1 {
+    text-align: left;
+
+    font-size: 4.8rem;
+  }
+
+  main .hero-section-text P {
+    padding-top: 2.5rem;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  main .hero-section-text button {
+    width: 40%;
+    margin-top: 2.5rem;
+    font-size: 1rem;
+  }
+
+  .hero-section-img {
+    margin-top: 0rem;
+    width: 100%;
+  }
+
+  .hero-section-img-desktop {
+    display: block;
+    margin-top: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-section-img img:first-of-type {
+    display: none;
+  }
+
+  .hero-logo {
+    display: none;
+  }
+
+  .hero-logo-desktop {
+    display: block;
+  }
+
+  .hero-logo-desktop img {
+    width: 14%;
+  }
+  .hero-logo-desktop img:nth-child(2) {
+    margin-left: 3rem;
+  }
+
+  .hero-logo-desktop img:nth-child(3) {
+    margin-left: 3rem;
+  }
+  /* Hero section ends */
+
+  /* support section starts */
+  .supports {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5rem;
+    justify-content: space-between;
+    line-height: 2rem;
+    padding-top: 1rem;
+  }
+
+  .support-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* support section starts */
+
+  /* healthy food section starts */
+
+  .healthy-food {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7rem;
+  }
+
+  .healthy-food-img img:first-of-type {
+    display: none;
+  }
+
+  .desktop-img-healthy {
+    display: block;
+  }
+
+  .healthy-food .healthy-food-text {
+    display: flex;
+    flex-direction: column;
+  }
+  .healthy-food .healthy-food-text p {
+    text-align: justify;
+    padding-bottom: 1.5rem;
+  }
+
+  .healthy-food .healthy-food-text .healtht-food-heading h2 {
+    font-size: 4rem;
+    text-align: justify;
+    font-weight: 500;
+  }
+  .healthy-food .healthy-food-text .healthy-food-list {
+    padding-left: 2rem;
+    padding-top: 2rem;
+  }
+
+  .healthy-food .healthy-food-text .healthy-food-list ul li {
+    font-size: 1.2rem;
+  }
+
+  /* healthy food section ends */
+
+  /* veggie food starts */
+  .veggie-food {
+    width: 100%;
+
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 6rem;
+  }
+
+  .veggie-food .veggie-food-text {
+    order: 1;
+  }
+
+  .veggie-food .veggie-food-text p {
+    padding-bottom: 1.5rem;
+    color: #1d1d1f;
+    margin-right: 31rem;
+  }
+
+  .veggie-food .veggie-food-text .veggie-food-heading h2 {
+    font-size: 3.9rem;
+
+    font-weight: 500;
+    margin-right: 2rem;
+  }
+
+  .veggie-product-information {
+    flex-direction: row;
+    margin-top: 3rem;
+    padding-right: 3rem;
+  }
+
+  .veggie-product-information .product h3 {
+    font-size: 3rem;
+    color: #06c167;
+    margin-right: 3rem;
+  }
+
+  .veggie-product-information .product p {
+    margin-right: 3rem;
+  }
+
+  .veggie-food .veggie-food-text button {
+    width: 40%;
+    font-size: 1rem;
+    margin-right: 21.5rem;
+  }
+  .veggie-food-img img:first-of-type {
+    display: none;
+  }
+  .veggie-food-img-desktop {
+    display: block;
+  }
+
+  .veggie-food .veggie-food-img {
+    width: 100%;
+    margin-top: 5rem;
+    order: 2;
+  }
+
+  .veggie-food .veggie-food-img img {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  /* Veggie food ends */
+
+  /* food varity starts */
+  .food-varity {
+    margin-top: 12rem;
+  }
+  .food-varity-wrapper {
+    margin-top: 3rem;
+    /* width: 100%; */
+
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  }
+
+  .food-varity-text {
+    background-color: #f3fcf7;
+    padding-top: 3rem;
+  }
+
+  .food-varity-text h3 {
+    font-size: 2rem;
+    padding-left: 2rem;
+    font-weight: 500;
+  }
+
+  .food-varity-text p {
+    font-size: 1.2rem;
+
+    padding-left: 2rem;
+  }
+
+  .food-varity-text button {
+    background-color: #e6f9f0;
+  }
+  /* food varity ends */
+
+  /* Product card starts */
+
+  .product-card-container {
+    margin-top: 12rem;
+    align-items: stretch;
+  }
+
+  .card-heading p {
+    text-align: left;
+    font-size: 1rem;
+  }
+
+  .card-heading h3 {
+    text-align: left;
+    font-size: 3rem;
+    font-weight: 600;
+  }
+
+  .product-card-container .card-list {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 2rem;
+  }
+
+  .product-card-container .card-list .food-card:hover {
+    border: 3px solid #06c167;
+    transition: all 0.2s ease-in;
+  }
+
+  /* product card ends */
+
+  /* background starts */
+  .backgroun {
+    margin-top: 14rem;
+  }
+  .backgroun h3 {
+    padding-top: 12rem;
+    font-size: 6rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 10rem 0 10rem;
+  }
+  /* Background Ends */
+
+  /* Footer starts */
+
+  .footer-container {
+    width: 80%;
+    margin: 12rem auto 0 auto;
+    flex-direction: row;
+    align-items: normal;
+    justify-content: space-between;
+    gap: 5rem;
+  }
+
+  .footer-container .foodies {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: normal;
+    gap: 2rem;
+  }
+  .footer-container .foodies h3 {
+    color: #06c167;
+    font-size: 2rem;
+    text-align: left;
+  }
+
+  .footer-container .foodies p {
+    text-align: start;
+    font-size: 1rem;
+    padding-right: 4rem;
+  }
+
+  .about-us h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+
+  .about-us ul {
+    text-align: left;
+  }
+
+  .about-us ul li {
+    margin-bottom: 1rem;
+  }
+
+  .company ul {
+    text-align: left;
+  }
+
+  .get-in-touch h3 {
+    text-align: left;
+    font-weight: 400;
+    font-size: 2rem;
+  }
+
+  .get-in-touch p {
+    text-align: left;
+  }
+
+  .get-in-touch .mail-form form {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .get-in-touch .mail-form form button {
+    margin-top: 0rem;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    margin-left: 1rem;
+  }
+
+  body .copyright {
+    display: block;
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 4rem;
+  }
+  .footer-container .copyright-mobile {
+    display: none;
+  }
+
+  /* Footer ends */
+}
